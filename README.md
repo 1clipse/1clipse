@@ -30,15 +30,19 @@ Three projects I use, improve, and contribute back to.
 
 <a href="https://github.com/farion1231/cc-switch"><img src="assets/cc-switch.svg" width="100%" alt="01 · CC Switch — Usage & accounting" /></a>
 
-<p>More reliable Codex usage tracking, without counting the same usage twice.</p>
+<p>More reliable usage tracking, consistent number formatting, and window recovery.</p>
 
 <p><strong>Merged</strong></p>
 <ul>
+  <li><a href="https://github.com/farion1231/cc-switch/pull/9503">#9503</a> — Use an explicit fallback for unsupported locales in usage charts.</li>
   <li><a href="https://github.com/farion1231/cc-switch/pull/9093">#9093</a> — Recover fork usage after parent idle gaps.</li>
   <li><a href="https://github.com/farion1231/cc-switch/pull/9105">#9105</a> · <a href="https://github.com/farion1231/cc-switch/pull/9106">#9106</a> — Token-total tests and cleaner validation.</li>
 </ul>
 <p><strong>Open</strong></p>
-<p><a href="https://github.com/farion1231/cc-switch/pull/9102">#9102</a> — Recover compaction timing without duplicate billing.</p>
+<ul>
+  <li><a href="https://github.com/farion1231/cc-switch/pull/9504">#9504</a> — Recover undersized saved windows, even when their position is unavailable.</li>
+  <li><a href="https://github.com/farion1231/cc-switch/pull/9102">#9102</a> — Recover compaction timing without duplicate billing.</li>
+</ul>
 
 </td>
 <td width="33%" valign="top">
