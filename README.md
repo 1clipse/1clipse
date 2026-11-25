@@ -34,13 +34,13 @@ Three projects I use, improve, and contribute back to.
 
 <p><strong>Merged</strong></p>
 <ul>
+  <li><a href="https://github.com/farion1231/cc-switch/pull/9504">#9504</a> — Recover undersized saved windows, even when their position is unavailable.</li>
   <li><a href="https://github.com/farion1231/cc-switch/pull/9503">#9503</a> — Use an explicit fallback for unsupported locales in usage charts.</li>
   <li><a href="https://github.com/farion1231/cc-switch/pull/9093">#9093</a> — Recover fork usage after parent idle gaps.</li>
   <li><a href="https://github.com/farion1231/cc-switch/pull/9105">#9105</a> · <a href="https://github.com/farion1231/cc-switch/pull/9106">#9106</a> — Token-total tests and cleaner validation.</li>
 </ul>
 <p><strong>Open</strong></p>
 <ul>
-  <li><a href="https://github.com/farion1231/cc-switch/pull/9504">#9504</a> — Recover undersized saved windows, even when their position is unavailable.</li>
   <li><a href="https://github.com/farion1231/cc-switch/pull/9102">#9102</a> — Recover compaction timing without duplicate billing.</li>
 </ul>
 
@@ -52,12 +52,15 @@ Three projects I use, improve, and contribute back to.
 <p>Smoother terminal input and more resilient agent collaboration.</p>
 
 <p><strong>Merged</strong></p>
-<p><a href="https://github.com/tt-a1i/hive/pull/46">#46</a> — Stabilize Codex input and cursor behavior; restore team access.</p>
+<ul>
+  <li><a href="https://github.com/tt-a1i/hive/pull/70">#70</a> — Restore Claude terminal scrolling on Windows.</li>
+  <li><a href="https://github.com/tt-a1i/hive/pull/46">#46</a> — Stabilize Codex input and cursor behavior; restore team access.</li>
+</ul>
 <p><strong>Open</strong></p>
 <ul>
-  <li><a href="https://github.com/tt-a1i/hive/pull/65">#65</a> — Switch orchestrator CLI after quota exhaustion.</li>
-  <li><a href="https://github.com/tt-a1i/hive/pull/70">#70</a> — Restore Claude terminal scrolling on Windows.</li>
+  <li><a href="https://github.com/tt-a1i/hive/pull/44">#44</a> — Add optional TypeSafe Jev integration.</li>
 </ul>
+<p><a href="https://github.com/tt-a1i/hive/pull/65">#65</a> — Proposed switching the orchestrator CLI after quota exhaustion. Superseded by <a href="https://github.com/tt-a1i/hive/pull/80">#80</a>.</p>
 
 </td>
 <td width="33%" valign="top">
