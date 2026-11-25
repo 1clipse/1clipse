@@ -39,10 +39,6 @@ Three projects I use, improve, and contribute back to.
   <li><a href="https://github.com/farion1231/cc-switch/pull/9093">#9093</a> — Recover fork usage after parent idle gaps.</li>
   <li><a href="https://github.com/farion1231/cc-switch/pull/9105">#9105</a> · <a href="https://github.com/farion1231/cc-switch/pull/9106">#9106</a> — Token-total tests and cleaner validation.</li>
 </ul>
-<p><strong>Open</strong></p>
-<ul>
-  <li><a href="https://github.com/farion1231/cc-switch/pull/9102">#9102</a> — Recover compaction timing without duplicate billing.</li>
-</ul>
 
 </td>
 <td width="33%" valign="top">
@@ -56,11 +52,6 @@ Three projects I use, improve, and contribute back to.
   <li><a href="https://github.com/tt-a1i/hive/pull/70">#70</a> — Restore Claude terminal scrolling on Windows.</li>
   <li><a href="https://github.com/tt-a1i/hive/pull/46">#46</a> — Stabilize Codex input and cursor behavior; restore team access.</li>
 </ul>
-<p><strong>Open</strong></p>
-<ul>
-  <li><a href="https://github.com/tt-a1i/hive/pull/44">#44</a> — Add optional TypeSafe Jev integration.</li>
-</ul>
-<p><a href="https://github.com/tt-a1i/hive/pull/65">#65</a> — Proposed switching the orchestrator CLI after quota exhaustion. Superseded by <a href="https://github.com/tt-a1i/hive/pull/80">#80</a>.</p>
 
 </td>
 <td width="33%" valign="top">
