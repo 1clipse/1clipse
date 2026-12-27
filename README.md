@@ -63,7 +63,7 @@ Two contributions I'm especially proud of are making diagrams easier to read in 
 
 <a href="https://github.com/SeemSeam/claude_codex_bridge"><img src="assets/ccb.svg" width="100%" alt="04 · CCB / Claude Codex Bridge — Native Windows" /></a>
 
-<a href="https://github.com/SeemSeam/claude_codex_bridge/stargazers"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FSeemSeam%2Fclaude_codex_bridge&amp;query=%24.stargazers_count&amp;style=flat-square&amp;label=%E2%98%85%20Stars&amp;labelColor=3b3733&amp;color=b65f43" alt="Claude Codex Bridge GitHub stars" /></a>
+<a href="https://github.com/SeemSeam/claude_codex_bridge/stargazers"><img src="https://img.shields.io/github/stars/SeemSeam/claude_codex_bridge?style=flat-square&amp;label=%E2%98%85%20Stars&amp;labelColor=3b3733&amp;color=b65f43" alt="Claude Codex Bridge GitHub stars" /></a>
 
 <p><strong>Native Windows support for Claude Codex Bridge</strong></p>
 <p>I improved startup, reconnection, and terminal input on Windows. I also added configuration safeguards, terminal checks, and a way to roll back updates.</p>
