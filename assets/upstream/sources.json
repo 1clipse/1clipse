@@ -1,5 +1,13 @@
 [
   {
+    "repo": "tt-a1i/archify",
+    "path": "docs/assets/archify-lockup-light.svg",
+    "commit": "4694462a8d51501f89f5c8f76e5364f022834afb",
+    "source": "https://github.com/tt-a1i/archify/blob/4694462a8d51501f89f5c8f76e5364f022834afb/docs/assets/archify-lockup-light.svg",
+    "file": "archify-lockup-light.svg",
+    "blob_sha": "1c692dfe1e5f26db459a50489a1e2d5c07a7df11"
+  },
+  {
     "repo": "farion1231/cc-switch",
     "path": "src-tauri/icons/128x128@2x.png",
     "commit": "8be840557bacd89d592f13ddc1bee0586afaea14",

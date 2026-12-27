@@ -14,58 +14,52 @@
 
 ## A little about me
 
-I'm **Kim**, based in **Nanjing, Jiangsu**. I contribute to open-source AI coding tools, with a focus on **usage tracking**, **terminal reliability**, and **native Windows support**.
+I'm **Kim**, an open-source contributor based in **Nanjing, Jiangsu**. I contribute fixes and features to the AI tools I use every day.
 
-I turn everyday frustrations into fixes others can use.
-
-<br />
+Two contributions I'm especially proud of are making diagrams easier to read in **[Archify](https://github.com/tt-a1i/archify/pull/1985)** and fixing how **[CC Switch](https://github.com/farion1231/cc-switch/pull/9093)** counts tokens in forked Codex sessions.
 
 ## Selected contributions
 
-Three projects I use, improve, and contribute back to.
-
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/farion1231/cc-switch"><img src="assets/cc-switch.svg" width="100%" alt="01 · CC Switch — Usage & accounting" /></a>
+<a href="https://github.com/tt-a1i/archify"><img src="assets/archify.svg" width="100%" alt="01 · Archify — Interactive diagrams" /></a>
 
-<p>More reliable usage tracking, consistent number formatting, and window recovery.</p>
-
-<p><strong>Merged</strong></p>
-<ul>
-  <li><a href="https://github.com/farion1231/cc-switch/pull/9504">#9504</a> — Recover undersized saved windows, even when their position is unavailable.</li>
-  <li><a href="https://github.com/farion1231/cc-switch/pull/9503">#9503</a> — Use an explicit fallback for unsupported locales in usage charts.</li>
-  <li><a href="https://github.com/farion1231/cc-switch/pull/9093">#9093</a> — Recover fork usage after parent idle gaps.</li>
-  <li><a href="https://github.com/farion1231/cc-switch/pull/9105">#9105</a> · <a href="https://github.com/farion1231/cc-switch/pull/9106">#9106</a> — Token-total tests and cleaner validation.</li>
-</ul>
+<p><strong>Clearer diagrams on hover</strong></p>
+<p>Browser tooltips used to cover nearby nodes and connections. I added a toolbar switch that hides them by default in the interactive viewer and remembers each reader’s choice.</p>
+<p>Screen readers still have access to node labels, and exported SVGs keep their titles. I also added browser tests and localized the control for all 10 supported locales.</p>
+<p><strong>Merged</strong> · <a href="https://github.com/tt-a1i/archify/pull/1985">#1985</a></p>
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/tt-a1i/hive"><img src="assets/hive.svg" width="100%" alt="02 · Hive — Terminal & collaboration" /></a>
+<a href="https://github.com/farion1231/cc-switch"><img src="assets/cc-switch.svg" width="100%" alt="02 · CC Switch — Usage and accounting" /></a>
 
-<p>Smoother terminal input and more resilient agent collaboration.</p>
-
-<p><strong>Merged</strong></p>
-<ul>
-  <li><a href="https://github.com/tt-a1i/hive/pull/70">#70</a> — Restore Claude terminal scrolling on Windows.</li>
-  <li><a href="https://github.com/tt-a1i/hive/pull/46">#46</a> — Stabilize Codex input and cursor behavior; restore team access.</li>
-</ul>
+<p><strong>Accurate token counts for Codex forks</strong></p>
+<p>I fixed a bug that left tokens out of usage reports when a Codex session forked after a long pause. I added tests to check that only the new session’s tokens count toward its total.</p>
+<p>I also fixed number formatting in usage charts and a bug that made the main window reopen as a thin strip.</p>
+<p><strong>Merged</strong> · <a href="https://github.com/farion1231/cc-switch/pull/9093">#9093</a> · <a href="https://github.com/farion1231/cc-switch/pull/9105">#9105</a> · <a href="https://github.com/farion1231/cc-switch/pull/9106">#9106</a> · <a href="https://github.com/farion1231/cc-switch/pull/9503">#9503</a> · <a href="https://github.com/farion1231/cc-switch/pull/9504">#9504</a></p>
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/SeemSeam/claude_codex_bridge"><img src="assets/ccb.svg" width="100%" alt="03 · CCB / Claude Codex Bridge — Native Windows" /></a>
+<a href="https://github.com/tt-a1i/hive"><img src="assets/hive.svg" width="100%" alt="03 · Hive — Terminal &amp; collaboration" /></a>
 
-<p>A more dependable native Windows experience for Claude Codex Bridge.</p>
+<p><strong>Reliable terminals and agent restarts</strong></p>
+<p>I fixed Claude terminal scrolling on Windows, stabilized Codex input and cursor movement, and isolated Codex launches so restarted workers use fresh credentials.</p>
+<p><strong>Merged</strong> · <a href="https://github.com/tt-a1i/hive/pull/88">#88</a> · <a href="https://github.com/tt-a1i/hive/pull/70">#70</a> · <a href="https://github.com/tt-a1i/hive/pull/46">#46</a></p>
 
-<p><strong>Merged</strong></p>
-<ul>
-  <li><a href="https://github.com/SeemSeam/claude_codex_bridge/pull/368">#368</a> — Improve startup, reconnect, and foreground input.</li>
-  <li><a href="https://github.com/SeemSeam/claude_codex_bridge/pull/384">#384</a> — Protect config; add terminal checks and update rollback.</li>
-</ul>
-<p>Changes kept within Windows-owned code and tooling.</p>
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/SeemSeam/claude_codex_bridge"><img src="assets/ccb.svg" width="100%" alt="04 · CCB / Claude Codex Bridge — Native Windows" /></a>
+
+<p><strong>Native Windows support for Claude Codex Bridge</strong></p>
+<p>I improved startup, reconnection, and terminal input on Windows. I also added configuration safeguards, terminal checks, and a way to roll back updates.</p>
+<p><strong>Merged</strong> · <a href="https://github.com/SeemSeam/claude_codex_bridge/pull/368">#368</a> · <a href="https://github.com/SeemSeam/claude_codex_bridge/pull/384">#384</a></p>
 
 </td>
 </tr>
