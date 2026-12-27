@@ -26,7 +26,7 @@ Two contributions I'm especially proud of are making diagrams easier to read in 
 
 <a href="https://github.com/tt-a1i/archify"><img src="assets/archify.svg" width="100%" alt="01 · Archify — Interactive diagrams" /></a>
 
-<a href="https://github.com/tt-a1i/archify/stargazers"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Ftt-a1i%2Farchify&amp;query=%24.stargazers_count&amp;style=flat-square&amp;label=%E2%98%85%20Stars&amp;labelColor=3b3733&amp;color=b65f43" alt="Archify GitHub stars" /></a>
+<a href="https://github.com/tt-a1i/archify/stargazers"><img src="https://img.shields.io/github/stars/tt-a1i/archify?style=flat-square&amp;label=%E2%98%85%20Stars&amp;labelColor=3b3733&amp;color=b65f43" alt="Archify GitHub stars" /></a>
 
 <p><strong>Clearer diagrams on hover</strong></p>
 <p>Browser tooltips used to cover nearby nodes and connections. I added a toolbar switch that hides them by default in the interactive viewer and remembers each reader’s choice.</p>
@@ -38,7 +38,7 @@ Two contributions I'm especially proud of are making diagrams easier to read in 
 
 <a href="https://github.com/farion1231/cc-switch"><img src="assets/cc-switch.svg" width="100%" alt="02 · CC Switch — Usage and accounting" /></a>
 
-<a href="https://github.com/farion1231/cc-switch/stargazers"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Ffarion1231%2Fcc-switch&amp;query=%24.stargazers_count&amp;style=flat-square&amp;label=%E2%98%85%20Stars&amp;labelColor=3b3733&amp;color=b65f43" alt="CC Switch GitHub stars" /></a>
+<a href="https://github.com/farion1231/cc-switch/stargazers"><img src="https://img.shields.io/github/stars/farion1231/cc-switch?style=flat-square&amp;label=%E2%98%85%20Stars&amp;labelColor=3b3733&amp;color=b65f43" alt="CC Switch GitHub stars" /></a>
 
 <p><strong>Accurate token counts for Codex forks</strong></p>
 <p>I fixed a bug that left tokens out of usage reports when a Codex session forked after a long pause. I added tests to check that only the new session’s tokens count toward its total.</p>
@@ -52,7 +52,7 @@ Two contributions I'm especially proud of are making diagrams easier to read in 
 
 <a href="https://github.com/tt-a1i/hive"><img src="assets/hive.svg" width="100%" alt="03 · Hive — Terminal &amp; collaboration" /></a>
 
-<a href="https://github.com/tt-a1i/hive/stargazers"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Ftt-a1i%2Fhive&amp;query=%24.stargazers_count&amp;style=flat-square&amp;label=%E2%98%85%20Stars&amp;labelColor=3b3733&amp;color=b65f43" alt="Hive GitHub stars" /></a>
+<a href="https://github.com/tt-a1i/hive/stargazers"><img src="https://img.shields.io/github/stars/tt-a1i/hive?style=flat-square&amp;label=%E2%98%85%20Stars&amp;labelColor=3b3733&amp;color=b65f43" alt="Hive GitHub stars" /></a>
 
 <p><strong>Reliable terminals and agent restarts</strong></p>
 <p>I fixed Claude terminal scrolling on Windows, stabilized Codex input and cursor movement, and isolated Codex launches so restarted workers use fresh credentials.</p>
