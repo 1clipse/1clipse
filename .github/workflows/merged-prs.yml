@@ -1,0 +1,156 @@
+name: Update merged PRs
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/merged-prs.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-merged-prs
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == '1clipse/1clipse' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Add newly merged public pull requests to the profile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          node --input-type=module <<'JS'
+          // Only repository slugs and PR numbers enter the profile. Never render PR bodies or titles.
+          const profile = '1clipse/1clipse';
+          const slug = '[A-Za-z0-9-]+/[A-Za-z0-9_.-]+';
+          const pull = new RegExp('^https://github\\.com/(' + slug + ')/pull/([1-9][0-9]*)$');
+          const begin = '<!-- merged-prs:start -->';
+          const end = '<!-- merged-prs:end -->';
+          const heading = '## Selected contributions';
+          const link = p => '<a href="' + p.url + '">#' + p.number + '</a>';
+          function update(readme, items) {
+            const card = '<p><strong>Merged</strong>';
+            const newline = readme.includes('\r\n') ? '\r\n' : '\n';
+            const lines = readme.split(newline);
+            const table = lines.indexOf('</table>', lines.indexOf(heading));
+            const start = lines.indexOf(begin);
+            const stop = lines.indexOf(end);
+            if (lines.indexOf(heading) < 0 || table < 0 || (start < 0) !== (stop < 0) ||
+                start !== lines.lastIndexOf(begin) || stop !== lines.lastIndexOf(end) ||
+                (start >= 0 && (start <= table || stop <= start))) {
+              throw new Error('Check the profile layout before updating');
+            }
+            const rows = new Map();
+            const seen = new Set();
+            for (const [i, row] of lines.entries()) {
+              const featured = row.startsWith(card) && i > lines.indexOf(heading) && i < table;
+              const extra = start >= 0 && i > start && i < stop && row.startsWith('<p>');
+              if (!featured && !extra) continue;
+              const projects = new Set();
+              for (const [, url] of row.matchAll(/href="([^"]+)"/g)) {
+                const m = url.match(pull);
+                if (!m) continue;
+                projects.add(m[1].toLowerCase());
+                seen.add(url.toLowerCase());
+              }
+              const [key] = projects;
+              if (!row.endsWith('</p>') || projects.size !== 1 || rows.has(key)) {
+                throw new Error('Ambiguous contribution row');
+              }
+              rows.set(key, i);
+            }
+            if (!rows.size) throw new Error('Missing contribution rows');
+            const additions = new Map();
+            for (const item of items) {
+              if (item.user?.id !== 116350974 || item.user.login.toLowerCase() !== '1clipse' ||
+                  item.state !== 'closed' || !item.pull_request?.merged_at) continue;
+              const url = item.html_url;
+              const match = url?.match(pull);
+              if (!match || Number(match[2]) !== item.number || item.pull_request.html_url !== url) continue;
+              const repo = match[1];
+              const key = repo.toLowerCase();
+              if (key === profile || seen.has(url.toLowerCase())) continue;
+              seen.add(url.toLowerCase());
+              if (!additions.has(key)) additions.set(key, []);
+              additions.get(key).push({repo, number: item.number, url, merged: item.pull_request.merged_at});
+            }
+            const extraRows = [];
+            for (const [key, prs] of additions) {
+              prs.sort((a, b) => a.merged.localeCompare(b.merged) || a.number - b.number);
+              const links = prs.map(link).join(' · ');
+              if (rows.has(key)) {
+                const i = rows.get(key);
+                lines[i] = lines[i].slice(0, -4) + ' · ' + links + '</p>';
+              } else {
+                const repo = prs[0].repo;
+                extraRows.push('<p><strong><a href="https://github.com/' + repo + '">' + repo +
+                  '</a></strong> · Merged · ' + links + '</p>');
+              }
+            }
+            if (extraRows.length) {
+              if (start < 0) lines.splice(table + 1, 0, '', begin, '## More contributions', '', ...extraRows, end);
+              else lines.splice(stop, 0, ...extraRows);
+            }
+            return lines.join(newline);
+          }
+
+          async function github(path, body) {
+            const headers = { Accept: 'application/vnd.github+json' };
+            // Use public search across projects. Only the profile contents endpoint needs the job token.
+            if (path.startsWith('/repos/' + profile + '/contents/')) {
+              headers.Authorization = 'Bearer ' + process.env.GH_TOKEN;
+            }
+            if (body) headers['Content-Type'] = 'application/json';
+            const response = await fetch('https://api.github.com' + path, {
+              headers, method: body ? 'PUT' : 'GET', redirect: 'error',
+              body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(30000)
+            });
+            if (!response.ok) throw new Error('GitHub API returned ' + response.status);
+            return response.json();
+          }
+
+          async function listMerged() {
+            const query = 'is:pr is:merged is:public author:1clipse -repo:' + profile;
+            const results = [];
+            let count;
+            for (let page = 1; page <= 10; page++) {
+              const path = '/search/issues?q=' + encodeURIComponent(query) +
+                '&sort=created&order=desc&per_page=100&page=' + page;
+              const data = await github(path);
+              count ??= data.total_count;
+              if (data.incomplete_results || count !== data.total_count || !Number.isInteger(count) ||
+                  count > 1000 || !Array.isArray(data.items)) throw new Error('Incomplete PR search');
+              results.push(...data.items);
+              if (results.length === count) {
+                if (new Set(results.map(x => x.id)).size !== count) throw new Error('Duplicate search page');
+                return results;
+              }
+              if (data.items.length < 100) break;
+            }
+            throw new Error('Incomplete PR search');
+          }
+          async function sync() {
+            const path = '/repos/' + profile + '/contents/README.md';
+            const [snapshot, items] = await Promise.all([github(path + '?ref=main'), listMerged()]);
+            if (!snapshot.sha || snapshot.encoding !== 'base64') throw new Error('Invalid README response');
+            const old = Buffer.from(snapshot.content, 'base64').toString('utf8');
+            const next = update(old, items);
+            console.log('Public merged PRs found:', items.length);
+            if (old === next) return console.log('Profile is current.');
+            if (update(next, items) !== next) throw new Error('Non-idempotent update');
+            await github(path, {
+              branch: 'main', sha: snapshot.sha, message: 'Refresh merged contributions',
+              content: Buffer.from(next, 'utf8').toString('base64')
+            });
+            console.log('Profile updated.');
+          }
+
+          await sync();
+          JS
