@@ -40,10 +40,11 @@ Two contributions I'm especially proud of are making diagrams easier to read in 
 
 <a href="https://github.com/farion1231/cc-switch/stargazers"><img src="https://img.shields.io/github/stars/farion1231/cc-switch?style=flat-square&amp;label=%E2%98%85%20Stars&amp;labelColor=3b3733&amp;color=b65f43" alt="CC Switch GitHub stars" /></a>
 
-<p><strong>Accurate token counts for Codex forks</strong></p>
-<p>I fixed a bug that left tokens out of usage reports when a Codex session forked after a long pause. I added tests to check that only the new session’s tokens count toward its total.</p>
+<p><strong>Codex token counts and Gemini reasoning levels</strong></p>
+<p>I fixed a bug that undercounted tokens when a Codex session forked after a long pause. I added tests to make sure each fork counts only its own tokens.</p>
+<p>In Antigravity’s Direct mode, CC Switch now saves the reasoning level you choose for Gemini Helium and Gemini 3.8 Flash.</p>
 <p>I also fixed number formatting in usage charts and a bug that made the main window reopen as a thin strip.</p>
-<p><strong>Merged</strong> · <a href="https://github.com/farion1231/cc-switch/pull/9093">#9093</a> · <a href="https://github.com/farion1231/cc-switch/pull/9105">#9105</a> · <a href="https://github.com/farion1231/cc-switch/pull/9106">#9106</a> · <a href="https://github.com/farion1231/cc-switch/pull/9503">#9503</a> · <a href="https://github.com/farion1231/cc-switch/pull/9504">#9504</a></p>
+<p><strong>Merged</strong> · <a href="https://github.com/farion1231/cc-switch/pull/9093">#9093</a> · <a href="https://github.com/farion1231/cc-switch/pull/9105">#9105</a> · <a href="https://github.com/farion1231/cc-switch/pull/9106">#9106</a> · <a href="https://github.com/farion1231/cc-switch/pull/9503">#9503</a> · <a href="https://github.com/farion1231/cc-switch/pull/9504">#9504</a> · <a href="https://github.com/farion1231/cc-switch/pull/11077">#11077</a></p>
 
 </td>
 </tr>
