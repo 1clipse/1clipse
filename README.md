@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-    <img src="assets/header-dark.svg" width="100%" alt="Kim · @1clipse — Open-source developer tools" />
+    <img src="assets/header-dark.svg" width="100%" alt="Kim · @1clipse — I’m looking for a role with more scope and resources. If you’re hiring, I’d love to hear from you." />
   </picture>
 </p>
 
