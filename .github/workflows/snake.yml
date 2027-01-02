@@ -1,0 +1,57 @@
+name: Generate contribution snake
+
+on:
+  schedule:
+    - cron: '18 */12 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/snake.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-contribution-snake
+
+jobs:
+  generate:
+    if: github.repository == '1clipse/1clipse' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Render dark and light contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: 1clipse
+          outputs: |
+            assets/contribution-snake-dark.svg?palette=github-dark&color_snake=#10b981&color_dots=#16181d,#4a281d,#8c3f27,#cf5c36,#f59e0b
+            assets/contribution-snake-light.svg?palette=github-light&color_snake=#059669&color_dots=#ece8df,#f3c6b6,#e69a7e,#d9734e,#b84a27
+
+      - name: Publish updated snake SVGs if changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for card in assets/contribution-snake-dark.svg assets/contribution-snake-light.svg; do
+            if git diff --quiet -- "$card" 2>/dev/null && git ls-files --error-unmatch "$card" >/dev/null 2>&1; then
+              continue
+            fi
+            sha=""
+            if git rev-parse --verify "HEAD:$card" >/dev/null 2>&1; then
+              sha="$(git rev-parse "HEAD:$card")"
+            fi
+            if [ -n "$sha" ]; then
+              gh api --method PUT "repos/1clipse/1clipse/contents/$card" \
+                -f branch=main -f message="Refresh $(basename "$card")" \
+                -f sha="$sha" -f content="$(base64 -w0 "$card")" --silent
+            else
+              gh api --method PUT "repos/1clipse/1clipse/contents/$card" \
+                -f branch=main -f message="Add $(basename "$card")" \
+                -f content="$(base64 -w0 "$card")" --silent
+            fi
+          done

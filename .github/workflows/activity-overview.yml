@@ -2,11 +2,15 @@ name: Update public activity overview
 
 on:
   schedule:
-    - cron: '32 20 * * *'
+    - cron: '32 */6 * * *'
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/activity-overview.mjs', '.github/workflows/activity-overview.yml']
+    paths:
+      - 'scripts/activity-overview.mjs'
+      - '.github/workflows/activity-overview.yml'
+      - 'README.md'
+      - 'assets/*.svg'
 
 permissions:
   contents: write
@@ -21,17 +25,16 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
-      - name: Render and publish the activity card if it changed
+      - name: Render activity and star cards
         env:
           GH_TOKEN: ${{ github.token }}
+        run: node scripts/activity-overview.mjs
+      - name: Publish all refreshed cards together
         run: |
           set -euo pipefail
-          card=assets/activity-overview.svg
-          node scripts/activity-overview.mjs
-          if git diff --quiet -- "$card"; then exit 0; fi
-          gh api --method PUT "repos/1clipse/1clipse/contents/$card" \
-            -f branch=main -f message='Refresh public activity overview' \
-            -f sha="$(git rev-parse "HEAD:$card")" \
-            -f content="$(base64 -w0 "$card")" --silent
+          git add -- assets/{activity-overview,archify,cc-switch,hive,ccb,header-dark,header-light}.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh profile activity and repository stars"
+          git push origin HEAD:main
