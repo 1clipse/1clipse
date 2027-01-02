@@ -1,59 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="324" viewBox="0 0 940 324" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="324" viewBox="0 0 960 324" role="img" aria-labelledby="title desc">
   <title id="title">Activity overview</title>
-  <desc id="desc">Public GitHub contributions over the past year. 97 commits, 19 pull requests, 13 issues, 0 code reviews.</desc>
+  <desc id="desc">Public GitHub contributions over the past year. 100 commits, 22 pull requests, 15 issues, 0 code reviews.</desc>
+  <defs>
+    <linearGradient id="polyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e06d44" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e06d44"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
   <style>
-    text { font-family:'Segoe UI','DejaVu Sans',sans-serif; font-size:18px; fill:#1f2328 }
-    .title { font-size:24px; font-weight:600 }
-    .note { fill:#59636e; font-size:16px }
-    .repo { fill:#0969da; font-size:17px }
-    .card { fill:#fff }
-    .rule { stroke:#d1d9e0 }
-    .icon { stroke:#59636e; fill:none; stroke-width:1.8; stroke-linejoin:round }
-    .axis { stroke:#116329; stroke-width:2.5; stroke-linecap:round }
-    .area { fill:#40c463; fill-opacity:.52 }
+    text { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif; font-size:15px; fill:#27272a }
+    .mono { font-family:ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace }
+    .title { font-size:21px; font-weight:700; letter-spacing:-0.4px }
+    .note { fill:#71717a; font-size:14px }
+    .repo { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; fill:#18181b; font-size:13.5px; font-weight:500 }
+    .count { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; fill:#cf5c36; font-size:14px; font-weight:700 }
+    .card { fill:#f8f6f1 }
+    .rule { stroke:#e4e0d8 }
+    .grid-ring { fill:none; stroke:#e4e0d8; stroke-dasharray:3 5 }
+    .icon { stroke:#cf5c36; fill:none; stroke-width:1.7; stroke-linejoin:round }
+    .axis { stroke:#cf5c36; stroke-width:1.8; stroke-linecap:round; stroke-opacity:0.45 }
+    .area { fill:url(#polyGrad); stroke:#e06d44; stroke-width:2; stroke-linejoin:round }
+    .node { fill:#f8f6f1; stroke:#e06d44; stroke-width:2.2 }
+    .track { fill:#ebe6dc }
+    .bar { fill:url(#barGrad); transform-origin:230px 0; animation:grow 1s ease-out both }
+    .pulse-poly { transform-origin:0 0; animation:breath 5s ease-in-out infinite }
+    @keyframes breath { 0%,100% { transform:scale(0.97); opacity:0.88 } 50% { transform:scale(1.03); opacity:1 } }
+    @keyframes grow { from { transform:scaleX(0) } to { transform:scaleX(1) } }
     @media (prefers-color-scheme: dark) {
-      text { fill:#f0f6fc }
-      .note { fill:#b1bac4 }
-      .repo { fill:#58a6ff }
-      .card { fill:#0d1117 }
-      .rule { stroke:#3d444d }
-      .icon { stroke:#b1bac4 }
-      .axis { stroke:#56d364 }
-      .area { fill:#2ea043; fill-opacity:.68 }
+      text { fill:#f4f4f5 }
+      .note { fill:#a1a1aa }
+      .repo { fill:#e4e4e7 }
+      .count { fill:#f59e0b }
+      .card { fill:#09090b }
+      .rule { stroke:#232329 }
+      .grid-ring { stroke:#232329 }
+      .icon { stroke:#e06d44 }
+      .axis { stroke:#e06d44; stroke-opacity:0.4 }
+      .node { fill:#09090b; stroke:#f59e0b }
+      .track { fill:#18181b }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bar, .pulse-poly { animation:none }
     }
   </style>
-  <rect class="card rule" x=".5" y=".5" width="939" height="323" rx="10"/>
-  <path class="rule" d="M463 24V300"/>
-  <g transform="translate(34 0)">
+  <rect class="card rule" x=".5" y=".5" width="959" height="323" rx="16"/>
+  <path class="rule" d="M472 28V296"/>
+  <g transform="translate(36 0)">
     <text class="title" y="52">Activity overview</text>
-    <text class="note" y="84">129 contributions to 17 public repositories</text>
-    <text class="note" y="126" font-weight="600">Most pull requests this past year</text>
-    <g transform="translate(0 166)">
+    <text class="note" y="80">137 public contributions across 18 repositories</text>
+    <text class="note mono" y="122" font-size="11.5" letter-spacing="1.2">TOP PULL REQUEST REPOSITORIES</text>
+    <g transform="translate(0 160)">
       <path class="icon" d="M5 -8v10m12 0v-8q0-4-4-4h-2m2-3-3 3 3 3M5 -8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 1 0 0 5M5 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5M17 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5"/>
-      <text x="34" y="3" class="repo">farion1231/cc-switch</text>
-      <text x="390" y="3" text-anchor="end" font-weight="600">7</text>
+      <text x="32" y="2" class="repo">farion1231/cc-switch</text>
+      <rect x="230" y="-8" width="140" height="8" rx="4" class="track"/>
+      <rect x="230" y="-8" width="140" height="8" rx="4" class="bar"/>
+      <text x="394" y="3" text-anchor="end" class="count">7</text>
     </g>
-    <g transform="translate(0 210)">
+    <g transform="translate(0 208)">
       <path class="icon" d="M5 -8v10m12 0v-8q0-4-4-4h-2m2-3-3 3 3 3M5 -8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 1 0 0 5M5 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5M17 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5"/>
-      <text x="34" y="3" class="repo">tt-a1i/hive</text>
-      <text x="390" y="3" text-anchor="end" font-weight="600">5</text>
+      <text x="32" y="2" class="repo">tt-a1i/hive</text>
+      <rect x="230" y="-8" width="140" height="8" rx="4" class="track"/>
+      <rect x="230" y="-8" width="100" height="8" rx="4" class="bar"/>
+      <text x="394" y="3" text-anchor="end" class="count">5</text>
     </g>
-    <g transform="translate(0 254)">
+    <g transform="translate(0 256)">
       <path class="icon" d="M5 -8v10m12 0v-8q0-4-4-4h-2m2-3-3 3 3 3M5 -8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 1 0 0 5M5 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5M17 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5"/>
-      <text x="34" y="3" class="repo">SeemSeam/claude_codex_bridge</text>
-      <text x="390" y="3" text-anchor="end" font-weight="600">3</text>
+      <text x="32" y="2" class="repo">zzzgydi/verge</text>
+      <rect x="230" y="-8" width="140" height="8" rx="4" class="track"/>
+      <rect x="230" y="-8" width="80" height="8" rx="4" class="bar"/>
+      <text x="394" y="3" text-anchor="end" class="count">4</text>
     </g>
   </g>
-  <g transform="translate(710 156)">
-    <polygon class="area" points="-96,0 0,19 13,0 0,0"/>
+  <g transform="translate(720 162)">
+    <polygon class="grid-ring" points="-92,0 0,92 92,0 0,-92"/>
+    <polygon class="grid-ring" points="-52,0 0,52 52,0 0,-52"/>
     <path class="axis" d="M-96 0H96M0 -96V96"/>
-    <circle class="card axis" cx="-96" cy="0" r="4"/>
-    <circle class="card axis" cx="0" cy="19" r="4"/>
-    <circle class="card axis" cx="13" cy="0" r="4"/>
-    <circle class="card axis" cx="0" cy="0" r="4"/>
-    <text x="-114" y="-3" text-anchor="end" font-weight="600">75%<tspan class="note" font-weight="400" x="-114" dy="21">Commits</tspan></text>
-    <text x="0" y="122" text-anchor="middle" font-weight="600">15%<tspan class="note" font-weight="400" x="0" dy="21">Pull requests</tspan></text>
-    <text x="114" y="-3" text-anchor="start" font-weight="600">10%<tspan class="note" font-weight="400" x="114" dy="21">Issues</tspan></text>
-    <text x="0" y="-128" text-anchor="middle" font-weight="600">0%<tspan class="note" font-weight="400" x="0" dy="21">Code reviews</tspan></text>
+    <g class="pulse-poly">
+      <polygon class="area" points="-92,0 0,20 14,0 0,0"/>
+      <circle class="node" cx="-92" cy="0" r="4"/>
+      <circle class="node" cx="0" cy="20" r="4"/>
+      <circle class="node" cx="14" cy="0" r="4"/>
+      <circle class="node" cx="0" cy="0" r="4"/>
+    </g>
+    <text x="-114" y="-4" text-anchor="end" font-weight="700" font-size="14">73%<tspan class="note" font-weight="400" font-size="12.5" x="-114" dy="19">Commits</tspan></text>
+    <text x="0" y="120" text-anchor="middle" font-weight="700" font-size="14">16%<tspan class="note" font-weight="400" font-size="12.5" x="0" dy="19">Pull requests</tspan></text>
+    <text x="114" y="-4" text-anchor="start" font-weight="700" font-size="14">11%<tspan class="note" font-weight="400" font-size="12.5" x="114" dy="19">Issues</tspan></text>
+    <text x="0" y="-124" text-anchor="middle" font-weight="700" font-size="14">0%<tspan class="note" font-weight="400" font-size="12.5" x="0" dy="19">Code reviews</tspan></text>
   </g>
 </svg>

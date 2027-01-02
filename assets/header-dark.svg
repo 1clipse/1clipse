@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="hd-title hd-desc">
+  <title id="hd-title">Kim · @1clipse — Open-source developer tools</title>
+  <desc id="hd-desc">Kim, an open-source contributor in Nanjing, China. Contributions to developer tools, with repository stars and merged pull requests.</desc>
+  <defs>
+    <pattern id="hd-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 H 0 V 32" fill="none" stroke="#ffffff" stroke-opacity="0.045" />
+    </pattern>
+    <radialGradient id="hd-fade" cx="34%" cy="50%" r="76%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <mask id="hd-grid-mask">
+      <rect width="960" height="330" fill="url(#hd-fade)" />
+    </mask>
+    <filter id="hd-blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="58" />
+    </filter>
+    <linearGradient id="hd-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#e06d44" stop-opacity="0.38" />
+    </linearGradient>
+    <linearGradient id="hd-eclipse-arc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#e06d44" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="hd-card">
+      <rect width="960" height="330" rx="20" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+
+    .signature { font-family: Georgia, 'Times New Roman', serif; font-weight: bold; font-style: italic; }
+    @keyframes drift1 {
+      to { transform: translate(135px, 38px); }
+    }
+    @keyframes drift2 {
+      to { transform: translate(-150px, -32px); }
+    }
+    @keyframes cycle {
+      0%        { opacity: 0; transform: translateY(10px); }
+      4%, 30%   { opacity: 1; transform: translateY(0); }
+      34%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+    @keyframes pulse {
+      50% { opacity: 0.35; }
+    }
+    @keyframes float {
+      to { transform: translateY(-8px); }
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(12px); }
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .orb1   { animation: drift1 14s ease-in-out infinite alternate; }
+    .orb2   { animation: drift2 18s ease-in-out infinite alternate; }
+    .line   { opacity: 0; animation: cycle 12s infinite; }
+    .l2     { animation-delay: 4s; }
+    .l3     { animation-delay: 8s; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    .dot    { animation: pulse 2.2s ease-in-out infinite; }
+    .float  { animation: float 6s ease-in-out infinite alternate; }
+    .rise   { animation: rise 0.85s ease-out both; }
+    .r2     { animation-delay: 0.14s; }
+    .r3     { animation-delay: 0.28s; }
+    .ec-arc { transform-origin: 774px 162px; animation: spin 22s linear infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .orb1, .orb2, .cursor, .dot, .float, .rise, .ec-arc { animation: none; }
+      .line { animation: none; opacity: 0; }
+      .l1   { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#hd-card)">
+    <!-- Deep Zinc-950 Base -->
+    <rect width="960" height="330" fill="#09090b" />
+
+    <!-- Drifting Aurora Mesh-Gradient Orbs -->
+    <g filter="url(#hd-blur)">
+      <circle class="orb1" cx="190" cy="84" r="135" fill="#e06d44" fill-opacity="0.16" />
+      <circle class="orb2" cx="770" cy="246" r="150" fill="#10b981" fill-opacity="0.18" />
+      <circle cx="520" cy="36" r="105" fill="#f59e0b" fill-opacity="0.10" />
+    </g>
+
+    <!-- Masked Architectural Grid -->
+    <rect width="960" height="330" fill="url(#hd-grid)" mask="url(#hd-grid-mask)" />
+
+    <!-- Subtle "1clipse" Solar Eclipse Ring Halo behind Floating Terminal -->
+    <circle cx="774" cy="162" r="118" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1" />
+    <circle class="ec-arc" cx="774" cy="162" r="118" fill="none" stroke="url(#hd-eclipse-arc)" stroke-width="2" stroke-linecap="round" stroke-dasharray="150 600" />
+  </g>
+
+  <!-- Crisp Glass Border -->
+  <rect x="0.5" y="0.5" width="959" height="329" rx="19.5" fill="none" stroke="url(#hd-border)" />
+
+  <g class="rise">
+    <text x="43" y="122" class="signature" textLength="201" lengthAdjust="spacingAndGlyphs" font-size="96" letter-spacing="-5" fill="#fff8ef">Kim</text>
+    <path d="M292 71L272 119" stroke="#ff946b" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="312" y="104" class="mono" font-size="25" letter-spacing="-.7" fill="#bfb3ac">@1clipse</text>
+  </g>
+  <text class="rise r2 sans" x="48" y="178" font-size="22" font-weight="500" letter-spacing="-.35" fill="#ede5df">I fix the little things that get in the way of coding.</text>
+
+  <g class="rise r3 mono" font-size="16.5">
+    <path d="M51 206l7 7-7 7M64 220h9" fill="none" stroke="#ff946b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#bfb3ac">
+      <text class="line l1" x="88" y="219">Terminal input for Claude and Codex<tspan class="cursor" fill="#ff946b"> ▌</tspan></text>
+      <text class="line l2" x="88" y="219">Token counts in forked Codex sessions<tspan class="cursor" fill="#ff946b"> ▌</tspan></text>
+      <text class="line l3" x="88" y="219"><tspan id="merged-total">14</tspan> merged pull requests<tspan class="cursor" fill="#ff946b"> ▌</tspan></text>
+    </g>
+  </g>
+
+  <g class="rise r3 mono" font-size="13" fill="#bfb3ac">
+    <path d="M48 251H544" stroke="#51423c"/>
+    <circle class="dot" cx="53" cy="281" r="4" fill="#34d399"/>
+    <text x="67" y="286">Nanjing, CN</text>
+    <text x="186" y="286">x.com/Knight1v9</text>
+    <text x="341" y="286">kimziyi0416@gmail.com</text>
+  </g>
+
+  <!-- Right Levitating Mini-Terminal Card (~/merged-prs) -->
+  <g class="rise r3">
+    <g class="float">
+      <rect x="614" y="48" width="300" height="212" rx="14" fill="#141417" fill-opacity="0.78" stroke="#ffffff" stroke-opacity="0.11" />
+      <circle cx="636" cy="70" r="4.8" fill="#ff5f57" />
+      <circle cx="653" cy="70" r="4.8" fill="#febc2e" />
+      <circle cx="670" cy="70" r="4.8" fill="#28c840" />
+      <text x="894" y="74" text-anchor="end" class="mono" font-size="13" fill="#71717a">~/merged-prs</text>
+      <line x1="614" y1="88" x2="914" y2="88" stroke="#ffffff" stroke-opacity="0.08" />
+
+      <g class="mono" font-size="14" fill="#e4e4e7">
+        <circle cx="636" cy="112" r="3.8" fill="#e06d44" />
+        <text x="650" y="116.5">cc-switch</text>
+        <text x="894" y="116.5" text-anchor="end" font-size="13" fill="#a1a1aa"><tspan fill="#f59e0b" id="stars-cc-switch">★ 165,763</tspan> · <tspan id="prs-cc-switch">6 PRs</tspan></text>
+
+        <circle cx="636" cy="142" r="3.8" fill="#38bdf8" />
+        <text x="650" y="146.5">archify</text>
+        <text x="894" y="146.5" text-anchor="end" font-size="13" fill="#a1a1aa"><tspan fill="#f59e0b" id="stars-archify">★ 116,973</tspan> · <tspan id="prs-archify">1 PR</tspan></text>
+
+        <circle cx="636" cy="172" r="3.8" fill="#f59e0b" />
+        <text x="650" y="176.5">ccb-bridge</text>
+        <text x="894" y="176.5" text-anchor="end" font-size="13" fill="#a1a1aa"><tspan fill="#f59e0b" id="stars-ccb">★ 3,670</tspan> · <tspan id="prs-ccb">2 PRs</tspan></text>
+
+        <circle cx="636" cy="202" r="3.8" fill="#10b981" />
+        <text x="650" y="206.5">verge</text>
+        <text x="894" y="206.5" text-anchor="end" font-size="13" fill="#a1a1aa"><tspan fill="#f59e0b" id="stars-verge">★ 2,837</tspan> · <tspan id="prs-verge">2 PRs</tspan></text>
+
+        <circle cx="636" cy="232" r="3.8" fill="#10b981" />
+        <text x="650" y="236.5">hive</text>
+        <text x="894" y="236.5" text-anchor="end" font-size="13" fill="#a1a1aa"><tspan fill="#f59e0b" id="stars-hive">★ 629</tspan> · <tspan id="prs-hive">3 PRs</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
