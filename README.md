@@ -60,6 +60,7 @@
 </p>
 
 <!-- merged-prs:start -->
+<p><strong><a href="https://github.com/zzzgydi/verge">zzzgydi/verge</a></strong> · Merged · <a href="https://github.com/zzzgydi/verge/pull/51">#51</a> · <a href="https://github.com/zzzgydi/verge/pull/52">#52</a></p>
 <!-- merged-prs:end -->
 
 ---
