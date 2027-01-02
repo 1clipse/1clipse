@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="hl-title hl-desc">
   <title id="hl-title">Kim · @1clipse — Open-source developer tools</title>
-  <desc id="hl-desc">Kim, an open-source contributor in Nanjing, China. I’m looking for a role with more scope and resources. If you’re hiring, I’d love to hear from you.</desc>
+  <desc id="hl-desc">Kim, an open-source contributor in Nanjing, China. I’m open to new roles and collaborations. Have a project in mind or resources to share? Let’s talk.</desc>
   <defs>
     <pattern id="hl-grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 H 0 V 32" fill="none" stroke="#1c1917" stroke-opacity="0.05" />
@@ -110,8 +110,8 @@
   </g>
 
   <text class="rise r2 sans" x="48" y="162" font-size="19" font-weight="500" fill="#40362e">
-    <tspan x="48">I’m looking for a role with more scope and resources.</tspan>
-    <tspan x="48" dy="26">If you’re hiring, <tspan font-weight="600" fill="#a64120">I’d love to hear from you.</tspan></tspan>
+    <tspan x="48">I’m open to new roles and collaborations.</tspan>
+    <tspan x="48" dy="26">Have a project in mind or resources to share? <tspan font-weight="600" fill="#a64120">Let’s talk.</tspan></tspan>
   </text>
 
   <g class="rise r3 mono" font-size="16.5">
@@ -119,7 +119,7 @@
     <g fill="#675b54">
       <text class="line l1" x="88" y="225">Terminal input for Claude and Codex<tspan class="cursor" fill="#bf5029"> ▌</tspan></text>
       <text class="line l2" x="88" y="225">Token counts in forked Codex sessions<tspan class="cursor" fill="#bf5029"> ▌</tspan></text>
-      <text class="line l3" x="88" y="225"><tspan id="merged-total">14</tspan> merged pull requests<tspan class="cursor" fill="#bf5029"> ▌</tspan></text>
+      <text class="line l3" x="88" y="225"><tspan id="merged-total">18</tspan> merged pull requests<tspan class="cursor" fill="#bf5029"> ▌</tspan></text>
     </g>
   </g>
 
@@ -144,11 +144,11 @@
       <g class="mono" font-size="14" fill="#292524">
         <circle cx="636" cy="112" r="3.8" fill="#cf5c36" />
         <text x="650" y="116.5">cc-switch</text>
-        <text x="894" y="116.5" text-anchor="end" font-size="13" fill="#78716c"><tspan fill="#a55309" font-weight="600" id="stars-cc-switch">★ 165,768</tspan> · <tspan id="prs-cc-switch">6 PRs</tspan></text>
+        <text x="894" y="116.5" text-anchor="end" font-size="13" fill="#78716c"><tspan fill="#a55309" font-weight="600" id="stars-cc-switch">★ 165,806</tspan> · <tspan id="prs-cc-switch">6 PRs</tspan></text>
 
         <circle cx="636" cy="142" r="3.8" fill="#0284c7" />
         <text x="650" y="146.5">archify</text>
-        <text x="894" y="146.5" text-anchor="end" font-size="13" fill="#78716c"><tspan fill="#a55309" font-weight="600" id="stars-archify">★ 116,983</tspan> · <tspan id="prs-archify">1 PR</tspan></text>
+        <text x="894" y="146.5" text-anchor="end" font-size="13" fill="#78716c"><tspan fill="#a55309" font-weight="600" id="stars-archify">★ 117,085</tspan> · <tspan id="prs-archify">1 PR</tspan></text>
 
         <circle cx="636" cy="172" r="3.8" fill="#d97706" />
         <text x="650" y="176.5">ccb-bridge</text>
@@ -156,7 +156,7 @@
 
         <circle cx="636" cy="202" r="3.8" fill="#059669" />
         <text x="650" y="206.5">verge</text>
-        <text x="894" y="206.5" text-anchor="end" font-size="13" fill="#78716c"><tspan fill="#a55309" font-weight="600" id="stars-verge">★ 2,876</tspan> · <tspan id="prs-verge">2 PRs</tspan></text>
+        <text x="894" y="206.5" text-anchor="end" font-size="13" fill="#78716c"><tspan fill="#a55309" font-weight="600" id="stars-verge">★ 3,176</tspan> · <tspan id="prs-verge">6 PRs</tspan></text>
 
         <circle cx="636" cy="232" r="3.8" fill="#059669" />
         <text x="650" y="236.5">hive</text>

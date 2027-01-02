@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-    <img src="assets/header-dark.svg" width="100%" alt="Kim · @1clipse — I’m looking for a role with more scope and resources. If you’re hiring, I’d love to hear from you." />
+    <img src="assets/header-dark.svg" width="100%" alt="Kim · @1clipse — I’m open to new roles and collaborations. Have a project in mind or resources to share? Let’s talk." />
   </picture>
 </p>
 
@@ -66,7 +66,7 @@
   <a href="https://github.com/zzzgydi/verge">
     <picture>
       <source media="(max-width: 700px)" srcset="assets/verge-mobile.svg" />
-      <img src="assets/verge.svg" width="100%" alt="Verge — PowerShell proxy commands and startup in the system tray" />
+      <img src="assets/verge.svg" width="100%" alt="Verge — Faster node lists, more reliable TUN reloads and QUIC controls" />
     </picture>
   </a>
 </p>
@@ -106,8 +106,8 @@
 <tr>
 <td width="135" align="center"><a href="https://github.com/zzzgydi/verge/stargazers"><img src="https://img.shields.io/github/stars/zzzgydi/verge?style=flat-square&amp;label=Verge&amp;labelColor=18181b&amp;color=64748b" alt="Verge GitHub stars" /></a></td>
 <td>
-<p>I made copied proxy commands work in PowerShell and added an option to start Verge in the system tray at login.</p>
-<p><strong>Merged</strong> · <a href="https://github.com/zzzgydi/verge/pull/51">#51</a> · <a href="https://github.com/zzzgydi/verge/pull/52">#52</a></p>
+<p>I made large node lists scroll more smoothly, fixed latency checks and prevented unnecessary TUN restarts during reloads. I also added QUIC controls and a tray startup option, and fixed proxy commands for PowerShell.</p>
+<p><strong>Merged</strong> · <a href="https://github.com/zzzgydi/verge/pull/51">#51</a> · <a href="https://github.com/zzzgydi/verge/pull/52">#52</a> · <a href="https://github.com/zzzgydi/verge/pull/76">#76</a> · <a href="https://github.com/zzzgydi/verge/pull/78">#78</a> · <a href="https://github.com/zzzgydi/verge/pull/88">#88</a> · <a href="https://github.com/zzzgydi/verge/pull/97">#97</a></p>
 </td>
 </tr>
 </table>

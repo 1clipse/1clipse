@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 112" width="960" height="112" role="img">
-  <title>Archify · ★ 116,983 · 1 PR</title>
+  <title>Archify · ★ 117,085 · 1 PR</title>
   <desc>Less clutter in interactive diagrams. Made tooltips optional and kept screen reader labels.</desc>
   <defs>
     <clipPath id="icon"><rect width="58" height="58" rx="12"/></clipPath>
@@ -41,7 +41,7 @@
   <rect x="274" y="238" width="108" height="104" rx="28" fill="#1DBBB7"/></g></g>
   <text x="106" y="50" font-size="26" font-weight="700" letter-spacing="-.7">Archify</text>
   <g transform="translate(106 78)" text-anchor="start">
-    <text class="metric" id="repo-stars">★ 116,983</text>
+    <text class="metric" id="repo-stars">★ 117,085</text>
     <text class="metric merged" x="106" y="0">1 PR</text>
   </g>
   <path d="M307 24V88" stroke="currentColor" opacity=".25"/>

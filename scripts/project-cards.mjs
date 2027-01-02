@@ -41,8 +41,8 @@ const cards = {
   },
   verge: {
     name: 'Verge', color: '#8a6bb3',
-    title: 'PowerShell and system tray support',
-    summary: 'Added a tray startup option and fixed proxy commands.',
+    title: 'Smoother node lists and reliable reloads',
+    summary: 'Fixed latency checks and added QUIC controls.',
     art: `<path d="M14 58H81A12 12 0 0 0 81 34H44A10 10 0 0 1 44 14H108" stroke-dasharray="5 5" class="route"/>
       <circle cx="14" cy="58" r="7" class="tile"/><path d="M100 6L109 14 100 22"/>
       <circle cx="81" cy="34" r="5" fill="currentColor"/>`,
