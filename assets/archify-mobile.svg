@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 142" width="430" height="142" role="img">
+  <title>Archify · ★ 116,978 · 1 PR</title>
+  <desc>Less clutter in interactive diagrams. Made tooltips optional and kept screen reader labels.</desc>
+  <defs>
+    <clipPath id="icon"><rect width="58" height="58" rx="12"/></clipPath>
+    <linearGradient id="wash">
+      <stop stop-color="#1685d1" stop-opacity=".065"/>
+      <stop offset=".42" stop-color="#1685d1" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1685d1" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <style>
+    svg { color: #1685d1 }
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill:#211f1d }
+    .paper { fill:#fbfaf7; stroke:#e9e5de }
+    .detail { fill:#5d5955 }
+    .metric { font: 600 15px ui-monospace, Consolas, monospace; fill:#aa530f }
+    .merged { fill:#635d58; font-weight:400 }
+    .tile { fill:currentColor; fill-opacity:.12 }
+    @media (prefers-color-scheme:dark) {
+      .paper { fill:#15171b; stroke:#2b3038 }
+      text { fill:#f7f4f1 }
+      .detail,.merged { fill:#bfc4cc }
+      .metric:not(.merged) { fill:#ffc16b }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .pulse { animation: breathe 2.8s ease-in-out infinite }
+      .meter { transform-origin:0 59px; animation: level 3s ease-in-out infinite }
+      .route { animation: flow 3s linear infinite }
+    }
+    @keyframes breathe { 50% {opacity:.22} }
+    @keyframes level { 50% {transform:scaleY(.64)} }
+    @keyframes flow { to {stroke-dashoffset:-40} }
+  </style>
+  <rect class="paper" x=".5" y=".5" width="429" height="141" rx="16"/>
+  <rect width="430" height="142" rx="16" fill="url(#wash)"/>
+  <g transform="translate(19 15) scale(.76)"><g transform="translate(-3 1) scale(.16)"><path d="M151 94 81 164C67 178 60 191 60 212V248H97V212C97 204 100 199 106 193L179 120Z" fill="#0856F5"/>
+  <path d="M238 135C252 132 261 126 270 116L321 167C334 180 339 194 339 213V248H303V213C303 204 300 199 294 193Z" fill="#1DBBB7"/>
+  <rect x="146" y="16" width="110" height="104" rx="30" fill="#0856F5"/>
+  <rect x="18" y="238" width="110" height="104" rx="28" fill="#0856F5"/>
+  <rect x="274" y="238" width="108" height="104" rx="28" fill="#1DBBB7"/></g></g>
+  <text x="75" y="46" font-size="24" font-weight="700" letter-spacing="-.7">Archify</text>
+  <g transform="translate(407 32)" text-anchor="end">
+    <text class="metric" id="repo-stars">★ 116,978</text>
+    <text class="metric merged" x="0" y="21">1 PR</text>
+  </g>
+  <path d="M20 71H410" stroke="currentColor" opacity=".23"/>
+  <text x="20" y="99" font-size="18" font-weight="600" letter-spacing="-.3">Less clutter in interactive diagrams</text>
+  <text x="20" y="123" font-size="14.5" class="detail">Made tooltips optional and kept screen reader labels.</text>
+</svg>

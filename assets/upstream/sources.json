@@ -30,5 +30,13 @@
     "source": "https://github.com/SeemSeam/claude_codex_bridge/blob/a898473333d1db03f0622e3af786b3d60a76c7e2/mobile/app/assets/brand/ccb-mobile-icon-1024.png",
     "file": "ccb.png",
     "blob_sha": "a2fe40081d561e97a656c656683b1092c2268c9a"
+  },
+  {
+    "repo": "zzzgydi/verge",
+    "path": "assets/branding/app-icon.svg",
+    "commit": "38cf9e8b771e97c8eac7c100bba2c045cba822d7",
+    "source": "https://github.com/zzzgydi/verge/blob/38cf9e8b771e97c8eac7c100bba2c045cba822d7/assets/branding/app-icon.svg",
+    "file": "verge.svg",
+    "blob_sha": "e2cd75e3ac2980316bd77d1c149390353210813d"
   }
 ]

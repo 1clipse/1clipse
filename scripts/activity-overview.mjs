@@ -1,6 +1,7 @@
 // Run from the repository root with an authenticated GitHub CLI.
+import { projectCard } from './project-cards.mjs';
 import { execFileSync } from 'node:child_process';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 
 const types = ['commit', 'pullRequest', 'issue', 'pullRequestReview'];
 const fields = types.map(type => `
@@ -46,10 +47,12 @@ for (const [key, slug] of Object.entries(projects)) {
   const stars = '★ ' + count.toLocaleString('en-US');
   const prs = [...merged].filter(link => link.startsWith(slug.toLowerCase() + '/pull/')).length;
   if (!prs) throw new Error(`Missing merged PRs for ${slug}`);
-  if (key !== 'verge') updateText(`assets/${key}.svg`, 'repo-stars', stars);
+  const prCount = prs === 1 ? '1 PR' : prs + ' PRs';
+  pending.set('assets/' + key + '.svg', projectCard(key, stars, prCount, false));
+  pending.set('assets/' + key + '-mobile.svg', projectCard(key, stars, prCount, true));
   for (const header of headers) {
     updateText(header, 'stars-' + key, stars);
-    updateText(header, 'prs-' + key, prs === 1 ? '1 PR' : prs + ' PRs');
+    updateText(header, 'prs-' + key, prCount);
   }
 }
 for (const header of headers) updateText(header, 'merged-total', String(merged.size));
@@ -166,5 +169,5 @@ ${positions.map(([x, y, anchor], i) => `    <text x="${x}" y="${y}" text-anchor=
 // Validate every project, SVG field and activity group before replacing any files.
 pending.set('assets/activity-overview.svg', svg);
 for (const [path, content] of pending) {
-  if (readFileSync(path, 'utf8') !== content) writeFileSync(path, content);
+  if (!existsSync(path) || readFileSync(path, 'utf8') !== content) writeFileSync(path, content);
 }

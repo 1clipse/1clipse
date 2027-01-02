@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - 'scripts/activity-overview.mjs'
+      - 'scripts/project-cards.mjs'
+      - 'assets/upstream/**'
       - '.github/workflows/activity-overview.yml'
       - 'README.md'
       - 'assets/*.svg'
@@ -32,7 +34,8 @@ jobs:
       - name: Publish all refreshed cards together
         run: |
           set -euo pipefail
-          git add -- assets/{activity-overview,archify,cc-switch,hive,ccb,header-dark,header-light}.svg
+          git add -- assets/{activity-overview,header-dark,header-light}.svg
+          git add -- assets/{archify,cc-switch,hive,ccb,verge}{,-mobile}.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

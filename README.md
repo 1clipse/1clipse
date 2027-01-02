@@ -19,78 +19,107 @@
 </p>
 
 <p align="center">
-  <a href="https://skillicons.dev">
+  <a href="https://github.com/tandpfun/skill-icons">
+    <img src="assets/stack-languages.svg" width="360" alt="TypeScript, JavaScript, Python, Rust, Kotlin, C++" />
+    <img src="assets/stack-scripting.svg" width="360" alt="Bash, PowerShell, HTML, CSS, SQLite, Markdown" />
+    <br />
+    <img src="assets/stack-frameworks.svg" width="360" alt="React, Vite, Tailwind CSS, Tauri, Node.js, FastAPI" />
+    <img src="assets/stack-tools.svg" width="360" alt="Gradle, Docker, Git, GitHub Actions, Windows, Linux" />
+  </a>
+</p>
+
+## Selected contributions
+
+<p>
+  <a href="https://github.com/tt-a1i/archify">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,rust,py,powershell,tauri,react,fastapi,git,githubactions,windows,linux&amp;theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,rust,py,powershell,tauri,react,fastapi,git,githubactions,windows,linux&amp;theme=light" />
-      <img src="https://skillicons.dev/icons?i=ts,js,rust,py,powershell,tauri,react,fastapi,git,githubactions,windows,linux&amp;theme=dark" alt="Tech Stack" />
+      <source media="(max-width: 700px)" srcset="assets/archify-mobile.svg" />
+      <img src="assets/archify.svg" width="100%" alt="Archify — Optional diagram tooltips and screen reader labels" />
     </picture>
   </a>
 </p>
 
----
+<p>
+  <a href="https://github.com/farion1231/cc-switch">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/cc-switch-mobile.svg" />
+      <img src="assets/cc-switch.svg" width="100%" alt="CC Switch — Accurate token counts in forked Codex sessions" />
+    </picture>
+  </a>
+</p>
 
-## Selected contributions
+<p>
+  <a href="https://github.com/tt-a1i/hive">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/hive-mobile.svg" />
+      <img src="assets/hive.svg" width="100%" alt="Hive — Smoother scrolling and cursor movement in terminals" />
+    </picture>
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/SeemSeam/claude_codex_bridge">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/ccb-mobile.svg" />
+      <img src="assets/ccb.svg" width="100%" alt="CCB Bridge — Native Windows startup, reconnection and terminal input" />
+    </picture>
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/zzzgydi/verge">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/verge-mobile.svg" />
+      <img src="assets/verge.svg" width="100%" alt="Verge — PowerShell proxy commands and startup in the system tray" />
+    </picture>
+  </a>
+</p>
+
+<details>
+<summary><strong>View merged pull requests</strong></summary>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/tt-a1i/archify"><img src="assets/archify.svg" width="100%" alt="01 · Archify — Interactive diagrams" /></a>
-
-<p><strong>Diagram tooltips that stay out of the way</strong></p>
-<p>I hid tooltips by default so they don’t cover nearby nodes. A toolbar toggle remembers your preference.</p>
-<p>Screen readers still get node labels, and exported SVGs keep their titles. I added browser tests and translations for all 10 locales.</p>
+<td width="135" align="center"><a href="https://github.com/tt-a1i/archify/stargazers"><img src="https://img.shields.io/github/stars/tt-a1i/archify?style=flat-square&amp;label=Archify&amp;labelColor=18181b&amp;color=0284c7" alt="Archify GitHub stars" /></a></td>
+<td>
+<p>The toolbar remembers the tooltip setting. SVG exports keep their titles. I added browser tests and translations for all 10 locales.</p>
 <p><strong>Merged</strong> · <a href="https://github.com/tt-a1i/archify/pull/1985">#1985</a></p>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/farion1231/cc-switch"><img src="assets/cc-switch.svg" width="100%" alt="02 · CC Switch — Usage and accounting" /></a>
-
-<p><strong>Accurate token counts for Codex forks</strong></p>
-<p>I fixed an undercount after long pauses and added tests to check that each fork counts only its own tokens.</p>
-<p>Antigravity’s Direct mode now remembers Gemini reasoning levels. I also fixed number formatting in charts and window sizing.</p>
-<p><strong>Merged</strong> · <a href="https://github.com/farion1231/cc-switch/pull/9093">#9093</a> · <a href="https://github.com/farion1231/cc-switch/pull/9105">#9105</a> · <a href="https://github.com/farion1231/cc-switch/pull/9106">#9106</a> · <a href="https://github.com/farion1231/cc-switch/pull/9503">#9503</a> · <a href="https://github.com/farion1231/cc-switch/pull/9504">#9504</a> · <a href="https://github.com/farion1231/cc-switch/pull/11077">#11077</a></p>
-
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/tt-a1i/hive"><img src="assets/hive.svg" width="100%" alt="03 · Hive — Terminal &amp; collaboration" /></a>
-
-<p><strong>Terminal input and agent restarts</strong></p>
-<p>I fixed terminal scrolling for Claude on Windows and stabilized input and cursor movement in Codex.</p>
-<p>Each restarted Codex worker now launches with fresh credentials.</p>
-<p><strong>Merged</strong> · <a href="https://github.com/tt-a1i/hive/pull/88">#88</a> · <a href="https://github.com/tt-a1i/hive/pull/70">#70</a> · <a href="https://github.com/tt-a1i/hive/pull/46">#46</a></p>
-
+<td width="135" align="center"><a href="https://github.com/farion1231/cc-switch/stargazers"><img src="https://img.shields.io/github/stars/farion1231/cc-switch?style=flat-square&amp;label=CC%20Switch&amp;labelColor=18181b&amp;color=e06d44" alt="CC Switch GitHub stars" /></a></td>
+<td>
+<p>I added tests to keep token counts separate across forks. I also fixed Gemini reasoning preferences in Direct mode, chart formatting and window sizing.</p>
+<p><strong>Merged</strong> · <a href="https://github.com/farion1231/cc-switch/pull/9093">#9093</a> · <a href="https://github.com/farion1231/cc-switch/pull/9105">#9105</a> · <a href="https://github.com/farion1231/cc-switch/pull/9106">#9106</a> · <a href="https://github.com/farion1231/cc-switch/pull/9503">#9503</a> · <a href="https://github.com/farion1231/cc-switch/pull/9504">#9504</a> · <a href="https://github.com/farion1231/cc-switch/pull/11077">#11077</a></p>
 </td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/SeemSeam/claude_codex_bridge"><img src="assets/ccb.svg" width="100%" alt="04 · CCB / Claude Codex Bridge — Native Windows" /></a>
-
-<p><strong>Native Windows support for CCB</strong></p>
-<p>I improved startup, reconnection, and terminal input for Claude Codex Bridge on Windows.</p>
-<p>I added configuration safeguards, terminal checks, and a way to roll back updates.</p>
+</tr>
+<tr>
+<td width="135" align="center"><a href="https://github.com/tt-a1i/hive/stargazers"><img src="https://img.shields.io/github/stars/tt-a1i/hive?style=flat-square&amp;label=Hive&amp;labelColor=18181b&amp;color=10b981" alt="Hive GitHub stars" /></a></td>
+<td>
+<p>I fixed terminal scrolling and cursor movement. Restarted Codex workers now get fresh credentials.</p>
+<p><strong>Merged</strong> · <a href="https://github.com/tt-a1i/hive/pull/88">#88</a> · <a href="https://github.com/tt-a1i/hive/pull/70">#70</a> · <a href="https://github.com/tt-a1i/hive/pull/46">#46</a></p>
+</td>
+</tr>
+<tr>
+<td width="135" align="center"><a href="https://github.com/SeemSeam/claude_codex_bridge/stargazers"><img src="https://img.shields.io/github/stars/SeemSeam/claude_codex_bridge?style=flat-square&amp;label=CCB&amp;labelColor=18181b&amp;color=f59e0b" alt="Claude Codex Bridge GitHub stars" /></a></td>
+<td>
+<p>I added configuration checks, terminal diagnostics and an option to roll back updates.</p>
 <p><strong>Merged</strong> · <a href="https://github.com/SeemSeam/claude_codex_bridge/pull/368">#368</a> · <a href="https://github.com/SeemSeam/claude_codex_bridge/pull/384">#384</a></p>
-
+</td>
+</tr>
+<tr>
+<td width="135" align="center"><a href="https://github.com/zzzgydi/verge/stargazers"><img src="https://img.shields.io/github/stars/zzzgydi/verge?style=flat-square&amp;label=Verge&amp;labelColor=18181b&amp;color=64748b" alt="Verge GitHub stars" /></a></td>
+<td>
+<p>I made copied proxy commands work in PowerShell and added an option to start Verge in the system tray at login.</p>
+<p><strong>Merged</strong> · <a href="https://github.com/zzzgydi/verge/pull/51">#51</a> · <a href="https://github.com/zzzgydi/verge/pull/52">#52</a></p>
 </td>
 </tr>
 </table>
 
 <!-- merged-prs:start -->
-<p><strong><a href="https://github.com/zzzgydi/verge">zzzgydi/verge</a></strong> · Merged · <a href="https://github.com/zzzgydi/verge/pull/51">#51</a> · <a href="https://github.com/zzzgydi/verge/pull/52">#52</a></p>
 <!-- merged-prs:end -->
 
-<details>
-<summary>Repository stars · cards refresh every 6 hours</summary>
-
-<a href="https://github.com/tt-a1i/archify/stargazers"><img src="https://img.shields.io/github/stars/tt-a1i/archify?style=flat-square&amp;label=Archify&amp;labelColor=18181b&amp;color=0284c7" alt="Archify GitHub stars" /></a>
-<a href="https://github.com/farion1231/cc-switch/stargazers"><img src="https://img.shields.io/github/stars/farion1231/cc-switch?style=flat-square&amp;label=CC%20Switch&amp;labelColor=18181b&amp;color=e06d44" alt="CC Switch GitHub stars" /></a>
-<a href="https://github.com/tt-a1i/hive/stargazers"><img src="https://img.shields.io/github/stars/tt-a1i/hive?style=flat-square&amp;label=Hive&amp;labelColor=18181b&amp;color=10b981" alt="Hive GitHub stars" /></a>
-<a href="https://github.com/SeemSeam/claude_codex_bridge/stargazers"><img src="https://img.shields.io/github/stars/SeemSeam/claude_codex_bridge?style=flat-square&amp;label=CCB&amp;labelColor=18181b&amp;color=f59e0b" alt="Claude Codex Bridge GitHub stars" /></a>
-<a href="https://github.com/zzzgydi/verge/stargazers"><img src="https://img.shields.io/github/stars/zzzgydi/verge?style=flat-square&amp;label=Verge&amp;labelColor=18181b&amp;color=64748b" alt="Verge GitHub stars" /></a>
+<sub>Project cards refresh every 6 hours. Select a star badge to see the stargazers.</sub>
 
 </details>
 
