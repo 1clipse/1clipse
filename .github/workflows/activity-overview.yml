@@ -1,0 +1,37 @@
+name: Update public activity overview
+
+on:
+  schedule:
+    - cron: '32 20 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/activity-overview.mjs', '.github/workflows/activity-overview.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity-overview
+
+jobs:
+  update:
+    if: github.repository == '1clipse/1clipse' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Render and publish the activity card if it changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          card=assets/activity-overview.svg
+          node scripts/activity-overview.mjs
+          if git diff --quiet -- "$card"; then exit 0; fi
+          gh api --method PUT "repos/1clipse/1clipse/contents/$card" \
+            -f branch=main -f message='Refresh public activity overview' \
+            -f sha="$(git rev-parse "HEAD:$card")" \
+            -f content="$(base64 -w0 "$card")" --silent

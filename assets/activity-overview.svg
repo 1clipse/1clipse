@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="324" viewBox="0 0 940 324" role="img" aria-labelledby="title desc">
+  <title id="title">Activity overview</title>
+  <desc id="desc">Public GitHub contributions over the past year. 96 commits, 19 pull requests, 13 issues, 0 code reviews.</desc>
+  <style>
+    text { font-family:'Segoe UI','DejaVu Sans',sans-serif; font-size:18px; fill:#1f2328 }
+    .title { font-size:24px; font-weight:600 }
+    .note { fill:#59636e; font-size:16px }
+    .repo { fill:#0969da; font-size:17px }
+    .card { fill:#fff }
+    .rule { stroke:#d1d9e0 }
+    .icon { stroke:#59636e; fill:none; stroke-width:1.8; stroke-linejoin:round }
+    .axis { stroke:#116329; stroke-width:2.5; stroke-linecap:round }
+    .area { fill:#40c463; fill-opacity:.52 }
+    @media (prefers-color-scheme: dark) {
+      text { fill:#f0f6fc }
+      .note { fill:#b1bac4 }
+      .repo { fill:#58a6ff }
+      .card { fill:#0d1117 }
+      .rule { stroke:#3d444d }
+      .icon { stroke:#b1bac4 }
+      .axis { stroke:#56d364 }
+      .area { fill:#2ea043; fill-opacity:.68 }
+    }
+  </style>
+  <rect class="card rule" x=".5" y=".5" width="939" height="323" rx="10"/>
+  <path class="rule" d="M463 24V300"/>
+  <g transform="translate(34 0)">
+    <text class="title" y="52">Activity overview</text>
+    <text class="note" y="84">128 contributions to 17 public repositories</text>
+    <text class="note" y="126" font-weight="600">Most pull requests this past year</text>
+    <g transform="translate(0 166)">
+      <path class="icon" d="M5 -8v10m12 0v-8q0-4-4-4h-2m2-3-3 3 3 3M5 -8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 1 0 0 5M5 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5M17 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5"/>
+      <text x="34" y="3" class="repo">farion1231/cc-switch</text>
+      <text x="390" y="3" text-anchor="end" font-weight="600">7</text>
+    </g>
+    <g transform="translate(0 210)">
+      <path class="icon" d="M5 -8v10m12 0v-8q0-4-4-4h-2m2-3-3 3 3 3M5 -8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 1 0 0 5M5 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5M17 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5"/>
+      <text x="34" y="3" class="repo">tt-a1i/hive</text>
+      <text x="390" y="3" text-anchor="end" font-weight="600">5</text>
+    </g>
+    <g transform="translate(0 254)">
+      <path class="icon" d="M5 -8v10m12 0v-8q0-4-4-4h-2m2-3-3 3 3 3M5 -8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 1 0 0 5M5 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5M17 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5"/>
+      <text x="34" y="3" class="repo">SeemSeam/claude_codex_bridge</text>
+      <text x="390" y="3" text-anchor="end" font-weight="600">3</text>
+    </g>
+  </g>
+  <g transform="translate(710 156)">
+    <polygon class="area" points="-96,0 0,19 13,0 0,0"/>
+    <path class="axis" d="M-96 0H96M0 -96V96"/>
+    <circle class="card axis" cx="-96" cy="0" r="4"/>
+    <circle class="card axis" cx="0" cy="19" r="4"/>
+    <circle class="card axis" cx="13" cy="0" r="4"/>
+    <circle class="card axis" cx="0" cy="0" r="4"/>
+    <text x="-114" y="-3" text-anchor="end" font-weight="600">75%<tspan class="note" font-weight="400" x="-114" dy="21">Commits</tspan></text>
+    <text x="0" y="122" text-anchor="middle" font-weight="600">15%<tspan class="note" font-weight="400" x="0" dy="21">Pull requests</tspan></text>
+    <text x="114" y="-3" text-anchor="start" font-weight="600">10%<tspan class="note" font-weight="400" x="114" dy="21">Issues</tspan></text>
+    <text x="0" y="-128" text-anchor="middle" font-weight="600">0%<tspan class="note" font-weight="400" x="0" dy="21">Code reviews</tspan></text>
+  </g>
+</svg>

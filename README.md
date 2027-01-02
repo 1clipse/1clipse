@@ -18,6 +18,10 @@ I'm **Kim**, an open-source contributor based in **Nanjing, Jiangsu**. I contrib
 
 Two contributions I'm especially proud of are making diagrams easier to read in **[Archify](https://github.com/tt-a1i/archify/pull/1985)** and fixing how **[CC Switch](https://github.com/farion1231/cc-switch/pull/9093)** counts tokens in forked Codex sessions.
 
+<p align="center">
+  <img src="assets/activity-overview.svg" width="100%" alt="Public GitHub activity by contribution type and repositories with the most pull requests" />
+</p>
+
 ## Selected contributions
 
 <table>
