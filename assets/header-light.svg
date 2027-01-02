@@ -139,11 +139,11 @@
       <g class="mono" font-size="14" fill="#292524">
         <circle cx="636" cy="112" r="3.8" fill="#cf5c36" />
         <text x="650" y="116.5">cc-switch</text>
-        <text x="894" y="116.5" text-anchor="end" font-size="13" fill="#78716c"><tspan fill="#a55309" font-weight="600" id="stars-cc-switch">★ 165,767</tspan> · <tspan id="prs-cc-switch">6 PRs</tspan></text>
+        <text x="894" y="116.5" text-anchor="end" font-size="13" fill="#78716c"><tspan fill="#a55309" font-weight="600" id="stars-cc-switch">★ 165,768</tspan> · <tspan id="prs-cc-switch">6 PRs</tspan></text>
 
         <circle cx="636" cy="142" r="3.8" fill="#0284c7" />
         <text x="650" y="146.5">archify</text>
-        <text x="894" y="146.5" text-anchor="end" font-size="13" fill="#78716c"><tspan fill="#a55309" font-weight="600" id="stars-archify">★ 116,978</tspan> · <tspan id="prs-archify">1 PR</tspan></text>
+        <text x="894" y="146.5" text-anchor="end" font-size="13" fill="#78716c"><tspan fill="#a55309" font-weight="600" id="stars-archify">★ 116,982</tspan> · <tspan id="prs-archify">1 PR</tspan></text>
 
         <circle cx="636" cy="172" r="3.8" fill="#d97706" />
         <text x="650" y="176.5">ccb-bridge</text>
@@ -151,7 +151,7 @@
 
         <circle cx="636" cy="202" r="3.8" fill="#059669" />
         <text x="650" y="206.5">verge</text>
-        <text x="894" y="206.5" text-anchor="end" font-size="13" fill="#78716c"><tspan fill="#a55309" font-weight="600" id="stars-verge">★ 2,861</tspan> · <tspan id="prs-verge">2 PRs</tspan></text>
+        <text x="894" y="206.5" text-anchor="end" font-size="13" fill="#78716c"><tspan fill="#a55309" font-weight="600" id="stars-verge">★ 2,871</tspan> · <tspan id="prs-verge">2 PRs</tspan></text>
 
         <circle cx="636" cy="232" r="3.8" fill="#059669" />
         <text x="650" y="236.5">hive</text>
