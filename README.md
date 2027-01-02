@@ -15,10 +15,6 @@
 </p>
 
 <p align="center">
-  I work on <strong>AI coding tools</strong>, from terminal input and token tracking to interactive diagrams.
-</p>
-
-<p align="center">
   <a href="https://github.com/tandpfun/skill-icons">
     <img src="assets/stack-languages.svg" width="360" alt="TypeScript, JavaScript, Python, Rust, Kotlin, C++" />
     <img src="assets/stack-scripting.svg" width="360" alt="Bash, PowerShell, HTML, CSS, SQLite, Markdown" />
